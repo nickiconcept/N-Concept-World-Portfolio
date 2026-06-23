@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N Concept World | Web Applications & Graphic Design Portfolio</title>
+  <meta name="description" content="Portfolio of N Concept World - Specialized in crafting premium web applications, modern UI/UX design, visual branding, and interactive digital experiences.">
+  <meta name="keywords" content="webapps, graphic design, UI/UX, software development, portfolio, frontend developer, brand identity, N Concept World">
+  <meta name="author" content="N Concept World">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-shapes"></i>
+        <span>N Concept</span> World
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#portfolio" class="nav-link">Work</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="nav-cta">Hire Us</a>
+      </nav>
+      
+      <div class="menu-toggle" id="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="greeting" id="dynamic-greeting">Loading session...</div>
+          <h1 class="hero-title">Crafting <span class="gradient-text">Premium Webapps</span> & Visual Designs</h1>
+          <p class="hero-subtitle">We design and build bespoke digital ecosystems. From responsive high-fidelity web applications to beautiful, modern brand graphics, we bring concepts to life.</p>
+          <div class="hero-cta-group">
+            <a href="#portfolio" class="btn btn-primary">
+              View Our Work
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="orbit orbit-1"></div>
+          <div class="orbit orbit-2"></div>
+          <div class="glass-sphere"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Skills Section -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Who We Are</span>
+          <h2 class="section-title">Bridging Code and Aesthetics</h2>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-text">
+            <p>At N Concept World, we believe that software shouldn't just be functional—it should be visually compelling, highly interactive, and incredibly pleasant to use.</p>
+            <p>We blend robust, modern web engineering principles with cutting-edge visual layouts. Whether it is building enterprise SaaS dashboards, modern client-facing applications, or establishing stunning brand identities, we thrive at the intersection of technical excellence and creative craft.</p>
+            <p>We focus on clean architectures, fast load times, accessible interfaces, and polished user journeys that convert visitors into active users.</p>
+          </div>
+          
+          <div class="skills-container">
+            <div class="skill-category">
+              <h3>Web Applications & Engineering</h3>
+              <div class="skills-grid">
+                <div class="skill-badge glass-panel"><i class="fa-brands fa-js" style="color: #f7df1e;"></i> JavaScript</div>
+                <div class="skill-badge glass-panel"><i class="fa-brands fa-node-js" style="color: #68a063;"></i> Node.js</div>
+                <div class="skill-badge glass-panel"><i class="fa-brands fa-react" style="color: #61dbfb;"></i> React</div>
+                <div class="skill-badge glass-panel"><i class="fa-brands fa-html5" style="color: #e34c26;"></i> HTML5</div>
+                <div class="skill-badge glass-panel"><i class="fa-brands fa-css3-alt" style="color: #264de4;"></i> CSS3 / Animations</div>
+                <div class="skill-badge glass-panel"><i class="fa-brands fa-git-alt" style="color: #f05032;"></i> Git & GitHub</div>
+                <div class="skill-badge glass-panel"><i class="fa-solid fa-database" style="color: #00a2ed;"></i> REST APIs</div>
+              </div>
+            </div>
+            
+            <div class="skill-category">
+              <h3>Creative Graphic Design</h3>
+              <div class="skills-grid">
+                <div class="skill-badge glass-panel"><i class="fa-brands fa-figma" style="color: #f24e1e;"></i> Figma UI/UX</div>
+                <div class="skill-badge glass-panel"><i class="fa-solid fa-palette" style="color: #ff007f;"></i> Branding Systems</div>
+                <div class="skill-badge glass-panel"><i class="fa-solid fa-cube" style="color: #e87d0d;"></i> 3D Asset Modeling</div>
+                <div class="skill-badge glass-panel"><i class="fa-solid fa-photo-film" style="color: #00c8ff;"></i> Photoshop</div>
+                <div class="skill-badge glass-panel"><i class="fa-solid fa-bezier-curve" style="color: #ff9f00;"></i> Illustrator</div>
+                <div class="skill-badge glass-panel"><i class="fa-solid fa-pen-nib" style="color: #a855f7;"></i> Vector Arts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Projects Section -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Projects</span>
+          <h2 class="section-title">Selected Masterpieces</h2>
+        </div>
+        
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="webapp">Web Apps</button>
+          <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+        </div>
+        
+        <div class="projects-grid" id="projects-grid">
+          <!-- Dynamically populated via Javascript to allow full Admin CRUD control -->
+          <div class="loading-projects">Loading portfolio...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Creative Process Section -->
+    <section id="process">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">How We Work</span>
+          <h2 class="section-title">Our Creative Journey</h2>
+        </div>
+        
+        <div class="process-grid">
+          <div class="process-card">
+            <div class="process-step step-cyan">01</div>
+            <h3 class="process-title">Discover</h3>
+            <p class="process-desc">Understanding objectives, analyzing user requirements, and drafting technical scope specifications.</p>
+          </div>
+          
+          <div class="process-card">
+            <div class="process-step step-indigo">02</div>
+            <h3 class="process-title">Design</h3>
+            <p class="process-desc">Creating wireframes, interactive UI mockups, typographic styling, and bold visual design concepts.</p>
+          </div>
+          
+          <div class="process-card">
+            <div class="process-step step-violet">03</div>
+            <h3 class="process-title">Develop</h3>
+            <p class="process-desc">Coding functional web solutions with clean semantic markup, custom styles, and fast responsive script engines.</p>
+          </div>
+          
+          <div class="process-card">
+            <div class="process-step step-magenta">04</div>
+            <h3 class="process-title">Deploy</h3>
+            <p class="process-desc">Performing thorough validation, launching files to remote servers, and configuring live applications.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <div class="section-header">
+            <span class="section-tag">Get in touch</span>
+            <h2 class="section-title">Let's Create Something Epic</h2>
+          </div>
+          <p>Have an exciting application idea, branding project, or custom requirement? Drop us a message! We typically reply within 24 hours.</p>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="contact-label">Email Us</div>
+                <div class="contact-value">hello@nconceptworld.com</div>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-value">Global / Remote Studio</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="social-links">
+            <a href="https://github.com/nickiconcept" target="_blank" class="social-btn"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-figma"></i></a>
+            <a href="#" class="social-btn"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        
+        <form class="contact-form glass-panel" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="contact-name" class="form-input" placeholder=" " required>
+            <label for="contact-name" class="form-label">Full Name</label>
+          </div>
+          
+          <div class="form-group">
+            <input type="email" id="contact-email" class="form-input" placeholder=" " required>
+            <label for="contact-email" class="form-label">Email Address</label>
+          </div>
+          
+          <div class="form-group">
+            <input type="text" id="contact-subject" class="form-input" placeholder=" " required>
+            <label for="contact-subject" class="form-label">Subject</label>
+          </div>
+          
+          <div class="form-group">
+            <textarea id="contact-message" class="form-input" placeholder=" " required></textarea>
+            <label for="contact-message" class="form-label">Tell us about your project...</label>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" style="justify-content: center; width: 100%;">
+            Send Message
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a href="#home" class="logo">
+          <i class="fa-solid fa-shapes"></i>
+          <span>N Concept</span> World
+        </a>
+        <div class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#portfolio">Work</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div>&copy; 2026 N Concept World. All rights reserved. Built with passion & precision.</div>
+        <div style="display: flex; gap: 1.5rem; align-items: center;">
+          <div id="local-time-indicator"><i class="fa-solid fa-clock"></i> Loading local time...</div>
+          <span class="admin-portal-trigger" id="admin-trigger">
+            <i class="fa-solid fa-key"></i>
+            Admin Portal
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <div class="back-to-top glass-panel" id="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+
+  <!-- ==========================================================================
+       Admin Control Module - Modals & Panels
+       ========================================================================== -->
+  
+  <!-- Admin Authentication Modal -->
+  <div class="admin-overlay" id="admin-auth-overlay">
+    <div class="admin-modal glass-panel">
+      <div class="admin-close" id="admin-auth-close"><i class="fa-solid fa-xmark"></i></div>
+      <div class="admin-title">
+        <i class="fa-solid fa-lock"></i>
+        Admin Access
+      </div>
+      <p style="color: var(--text-secondary); font-size: 0.9rem;">Please enter the administrator password to manage portfolio items.</p>
+      
+      <form class="admin-form" id="admin-login-form">
+        <div class="form-group">
+          <input type="password" id="admin-password" class="form-input" placeholder=" " required>
+          <label for="admin-password" class="form-label">Password</label>
+        </div>
+        <button type="submit" class="btn btn-primary" style="justify-content: center; width: 100%;">
+          Verify Password
+          <i class="fa-solid fa-shield-halved"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Main Dashboard Panel -->
+  <div class="admin-overlay" id="admin-dash-overlay">
+    <div class="admin-modal glass-panel admin-dashboard">
+      
+      <!-- Dashboard Header -->
+      <div class="admin-dash-header">
+        <div class="admin-title">
+          <i class="fa-solid fa-gears"></i>
+          Portfolio Admin Console
+        </div>
+        <div style="display: flex; gap: 1rem; align-items: center;">
+          <button class="btn btn-secondary" id="admin-logout-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+          </button>
+          <div class="admin-close" id="admin-dash-close" style="position: static; font-size: 1.25rem;"><i class="fa-solid fa-xmark"></i></div>
+        </div>
+      </div>
+      
+      <!-- Dashboard Grid Layout -->
+      <div class="admin-dash-body">
+        
+        <!-- Left Side: Interactive Projects Table/List -->
+        <div class="admin-dash-list">
+          <h3 style="font-family: var(--font-display); font-size: 1.2rem; display: flex; justify-content: space-between; align-items: center;">
+            <span>Current Project Inventory</span>
+            <button class="btn btn-primary" id="admin-new-btn" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+              <i class="fa-solid fa-plus"></i> Add New Project
+            </button>
+          </h3>
+          <div id="admin-projects-list" style="display: flex; flex-direction: column; gap: 1rem;">
+            <!-- Rendered dynamically -->
+          </div>
+          
+          <div style="margin-top: 1rem; border-top: 1px solid var(--border-glass); padding-top: 1rem;">
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem;">Export Source JSON</h3>
+            <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.5rem;">Copy this configuration array and paste it into your local JavaScript source file (the `DEFAULT_PROJECTS` array in `app.js`) to make your updates permanent in Git.</p>
+            <button class="btn btn-secondary" id="admin-export-btn" style="padding: 0.4rem 0.8rem; font-size: 0.8rem; margin-bottom: 0.5rem;">
+              <i class="fa-solid fa-code"></i> Generate Export Array
+            </button>
+            <div id="json-export-output" class="json-output-area" style="display: none;"></div>
+          </div>
+        </div>
+        
+        <!-- Right Side: Create/Edit Action Form panel -->
+        <div class="admin-dash-form-wrapper">
+          <form class="admin-form" id="admin-project-form">
+            <h3 id="form-action-title">Create New Portfolio Item</h3>
+            <input type="hidden" id="edit-project-id" value="">
+            
+            <div class="form-group">
+              <input type="text" id="project-title-input" class="form-input" placeholder=" " required>
+              <label for="project-title-input" class="form-label">Project Title</label>
+            </div>
+            
+            <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+              <label for="project-category-input" style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-code);">Category</label>
+              <select id="project-category-input" class="admin-select" required>
+                <option value="webapp">Web Application</option>
+                <option value="graphic">Graphic Design</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <input type="text" id="project-demo-input" class="form-input" placeholder=" " required>
+              <label for="project-demo-input" class="form-label">Demo URL / View Link</label>
+            </div>
+            
+            <div class="form-group">
+              <input type="text" id="project-code-input" class="form-input" placeholder=" ">
+              <label for="project-code-input" class="form-label">GitHub Repository URL (Optional)</label>
+            </div>
+            
+            <div class="form-group">
+              <input type="text" id="project-icon-input" class="form-input" placeholder=" " required>
+              <label for="project-icon-input" class="form-label">Graphics FontAwesome Icon Class (e.g. fa-laptop-code, fa-palette)</label>
+            </div>
+
+            <div style="display: flex; gap: 1rem;">
+              <div style="display: flex; flex-direction: column; width: 50%;">
+                <label for="project-color1-input" style="font-size: 0.75rem; color: var(--text-muted);">Glow Start Color</label>
+                <input type="color" id="project-color1-input" style="width:100%; height:38px; border-radius:4px; border:none; background:none;" value="#00f0ff">
+              </div>
+              <div style="display: flex; flex-direction: column; width: 50%;">
+                <label for="project-color2-input" style="font-size: 0.75rem; color: var(--text-muted);">Glow End Color</label>
+                <input type="color" id="project-color2-input" style="width:100%; height:38px; border-radius:4px; border:none; background:none;" value="#6366f1">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <textarea id="project-desc-input" class="form-input" placeholder=" " required style="min-height: 80px;"></textarea>
+              <label for="project-desc-input" class="form-label">Short Description</label>
+            </div>
+            
+            <div class="form-group">
+              <input type="text" id="project-tags-input" class="form-input" placeholder=" " required>
+              <label for="project-tags-input" class="form-label">Tech Tags (comma separated, e.g. React, Node, CSS)</label>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" id="project-form-submit" style="justify-content: center; margin-top: 0.5rem;">
+              <i class="fa-solid fa-save"></i> Save Portfolio Item
+            </button>
+            <button type="button" class="btn btn-secondary" id="project-form-cancel" style="justify-content: center; display: none;">
+              Cancel Edit
+            </button>
+          </form>
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
